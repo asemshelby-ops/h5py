@@ -467,7 +467,7 @@ Reference
 
         NumPy-style slicing to retrieve data.  See :ref:`dataset_slicing`.
 
-    .. method:: __setitem__(args)
+    .. method:: __setitem__(args, val)
 
         NumPy-style slicing to write data.  See :ref:`dataset_slicing`.
 
@@ -477,7 +477,7 @@ Reference
         A dataset could be inaccessible for several reasons. For instance, the
         dataset, or the file it belongs to, may have been closed elsewhere.
 
-        >>> f = h5py.open(filename)
+        >>> f = h5py.File(filename)
         >>> dset = f["MyDS"]
         >>> f.close()
         >>> if dset:

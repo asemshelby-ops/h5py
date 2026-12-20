@@ -201,7 +201,7 @@ Reference
         A group could be inaccessible for several reasons. For instance, the
         group, or the file it belongs to, may have been closed elsewhere.
 
-        >>> f = h5py.open(filename)
+        >>> f = h5py.File(filename)
         >>> group = f["MyGroup"]
         >>> f.close()
         >>> if group:
