@@ -232,7 +232,8 @@ Reference
 
         :return: a set-like object.
 
-    .. method:: get(name, default=None, getclass=False, getlink=False)
+    .. method:: get(name, default=None, getclass=False, getlink=False, \
+        elink_mode=None, elink_locking=None, elink_swmr=None)
 
         Retrieve an item, or information about an item.  `name` and `default`
         work like the standard Python ``dict.get``.

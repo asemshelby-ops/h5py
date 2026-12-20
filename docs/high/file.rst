@@ -521,7 +521,8 @@ Reference
     swmr=False, rdcc_nslots=None, rdcc_nbytes=None, rdcc_w0=None, \
     track_order=None, fs_strategy=None, fs_persist=False, fs_threshold=1, \
     fs_page_size=None, page_buf_size=None, min_meta_keep=0, min_raw_keep=0, \
-    locking=None, alignment_threshold=1, alignment_interval=1, **kwds)
+    locking=None, alignment_threshold=1, alignment_interval=1, \
+    meta_block_size=None, *, track_times=False, **kwds)
 
     Open or create a new file.
 
@@ -604,7 +605,7 @@ Reference
         :param block_size: Chunk size for new memory alloactions (default 64 KiB).
 
         Other keyword arguments are like :class:`File`, although name, mode,
-        driver and locking can't be passed.
+        driver, locking and backing_store can't be passed.
 
     .. method:: __bool__()
 
